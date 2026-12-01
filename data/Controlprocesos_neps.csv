@@ -385,7 +385,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|01/12/2026 12:18:21 AM|01/12/2026 12:18:22 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 720|720_CONSULTACUENTAS|01/12/2026 12:21:12 AM|01/12/2026 12:21:18 AM|6s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|01/12/2026 12:26:12 AM|01/12/2026 12:26:18 AM|6s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-141|AUDITA|01/12/2026 12:28:18 AM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                              
+141|AUDITA|01/12/2026 12:28:18 AM|01/12/2026 06:58:17 AM|6h 29m 59s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                 
 303|MOVILIDAD PROGRAMADA|01/12/2026 12:28:18 AM|01/12/2026 12:29:28 AM|1m 10s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 355|MOVILIDAD EPSS37|01/12/2026 12:28:18 AM|01/12/2026 12:28:26 AM|8s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
 460|REPORTE_AGRUPADORES|01/12/2026 12:28:18 AM|01/12/2026 12:28:22 AM|4s|TPBOG001|TERMINADO|MENSUAL|FAMISANA|                                                                                           
@@ -660,7 +660,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 547|JOB_EXT_PLANO_UDEA_RUN|01/12/2026 04:28:18 AM|01/12/2026 04:28:20 AM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|01/12/2026 04:28:18 AM|01/12/2026 04:28:19 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
 730|ACT BANDEJA MASTER|01/12/2026 04:28:18 AM|01/12/2026 04:28:38 AM|20s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
-9|AFILXEMPRESA|01/12/2026 04:28:19 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                          
+9|AFILXEMPRESA|01/12/2026 04:28:19 AM|01/12/2026 06:45:45 AM|2h 17m 26s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 39|ENVIO ARCHIVOS IPS EXCLUSIVAS DE A&A Y NO EXCLUSIVAS|01/12/2026 04:28:22 AM|01/12/2026 06:21:41 AM|1h 53m 19s|APBOG006|TERMINADO|DIARIO|FAMISANA|                                                    
 720|720_CONSULTACUENTAS|01/12/2026 04:31:11 AM|01/12/2026 04:31:14 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|01/12/2026 04:36:11 AM|01/12/2026 04:36:13 AM|2s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
