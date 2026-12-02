@@ -390,7 +390,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 355|MOVILIDAD EPSS37|02/12/2026 12:28:17 AM|02/12/2026 12:28:25 AM|8s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
 270|CARGA MAPIISSUPC|02/12/2026 12:28:17 AM|02/12/2026 12:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
 220|GENERA FACTURAS PAC|02/12/2026 12:28:17 AM|02/12/2026 12:28:19 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
-141|AUDITA|02/12/2026 12:28:17 AM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                              
+141|AUDITA|02/12/2026 12:28:17 AM|02/12/2026 06:58:17 AM|6h 30m|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
 303|MOVILIDAD PROGRAMADA|02/12/2026 12:28:17 AM|02/12/2026 12:29:26 AM|1m 9s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                        
 547|JOB_EXT_PLANO_UDEA_RUN|02/12/2026 12:28:17 AM|02/12/2026 12:28:20 AM|3s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|02/12/2026 12:28:17 AM|02/12/2026 12:28:19 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
@@ -650,7 +650,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 55|TAREA_4_CARGUESUPCV5|02/12/2026 04:28:17 AM|02/12/2026 04:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 270|CARGA MAPIISSUPC|02/12/2026 04:28:17 AM|02/12/2026 04:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
 271|DESCARGUE MAPISSSUPC|02/12/2026 04:28:17 AM|02/12/2026 04:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
-9|AFILXEMPRESA|02/12/2026 04:28:18 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                          
+9|AFILXEMPRESA|02/12/2026 04:28:18 AM|02/12/2026 06:49:57 AM|2h 21m 39s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 39|ENVIO ARCHIVOS IPS EXCLUSIVAS DE A&A Y NO EXCLUSIVAS|02/12/2026 04:28:21 AM|02/12/2026 06:21:38 AM|1h 53m 17s|APBOG006|TERMINADO|DIARIO|FAMISANA|                                                    
 720|720_CONSULTACUENTAS|02/12/2026 04:31:09 AM|02/12/2026 04:31:12 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|02/12/2026 04:36:09 AM|02/12/2026 04:36:12 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
