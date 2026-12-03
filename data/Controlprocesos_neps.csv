@@ -641,7 +641,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 355|MOVILIDAD EPSS37|03/12/2026 04:28:16 AM|03/12/2026 04:28:25 AM|9s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
 547|JOB_EXT_PLANO_UDEA_RUN|03/12/2026 04:28:16 AM|03/12/2026 04:28:19 AM|3s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 303|MOVILIDAD PROGRAMADA|03/12/2026 04:28:17 AM|03/12/2026 04:29:55 AM|1m 38s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
-9|AFILXEMPRESA|03/12/2026 04:28:17 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                          
+9|AFILXEMPRESA|03/12/2026 04:28:17 AM|03/12/2026 06:41:57 AM|2h 13m 40s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 271|DESCARGUE MAPISSSUPC|03/12/2026 04:28:20 AM|03/12/2026 04:28:25 AM|5s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
 220|GENERA FACTURAS PAC|03/12/2026 04:28:20 AM|03/12/2026 04:28:24 AM|4s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|03/12/2026 04:28:20 AM|03/12/2026 04:28:24 AM|4s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
