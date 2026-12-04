@@ -1371,7 +1371,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 220|GENERA FACTURAS PAC|03/12/2026 05:58:20 PM|03/12/2026 05:58:24 PM|4s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|03/12/2026 05:58:20 PM|03/12/2026 05:58:24 PM|4s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 270|CARGA MAPIISSUPC|03/12/2026 05:58:20 PM|03/12/2026 05:58:25 PM|5s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
-582|REP_REGIONALES_DIRECC|03/12/2026 05:58:20 PM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                               
+582|REP_REGIONALES_DIRECC|03/12/2026 05:58:20 PM|03/12/2026 06:55:02 PM|56m 42s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                     
 222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|03/12/2026 05:58:20 PM|03/12/2026 05:58:24 PM|4s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
 55|TAREA_4_CARGUESUPCV5|03/12/2026 05:58:21 PM|03/12/2026 05:58:26 PM|5s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 271|DESCARGUE MAPISSSUPC|03/12/2026 05:58:21 PM|03/12/2026 05:58:26 PM|5s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
