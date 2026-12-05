@@ -1354,7 +1354,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 348|CARGUE BASE FACTURAS - ASESOR|04/12/2026 05:58:15 PM|||BDBOG002|EN EJECUCION|SEMANAL|BI|                                                                                                            
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|04/12/2026 05:58:15 PM|04/12/2026 05:58:18 PM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 354|MOVILIDAD DNP|04/12/2026 05:58:16 PM|04/12/2026 05:58:22 PM|6s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                  
-142|VERIFICADOR DE NOVEDADES|04/12/2026 05:58:16 PM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                            
+142|VERIFICADOR DE NOVEDADES|04/12/2026 05:58:16 PM|04/12/2026 06:53:50 PM|55m 34s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                  
 147|ARCHIVOS PARA COLSUBSIDIO|04/12/2026 05:58:16 PM|04/12/2026 06:01:02 PM|2m 46s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                  
 134|GESTION|04/12/2026 05:58:16 PM|04/12/2026 06:00:20 PM|2m 4s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
 220|GENERA FACTURAS PAC|04/12/2026 05:58:16 PM|04/12/2026 05:58:18 PM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
@@ -1368,7 +1368,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 55|TAREA_4_CARGUESUPCV5|04/12/2026 05:58:18 PM|04/12/2026 05:58:21 PM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 482|ACTUALIZACION_REGISTRADA_ENVIADA|04/12/2026 05:58:18 PM|04/12/2026 06:00:02 PM|1m 44s|TPBOG001|TERMINADO|DIARIO|PR_BATCH|                                                                           
 629|RPTE_DIARIO_MALLA_LICENCIAS|04/12/2026 05:58:18 PM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                         
-582|REP_REGIONALES_DIRECC|04/12/2026 05:58:18 PM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                               
+582|REP_REGIONALES_DIRECC|04/12/2026 05:58:18 PM|04/12/2026 06:55:25 PM|57m 7s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                      
 599|REPORTE REP_DATOS_DISPENSACION|04/12/2026 05:58:19 PM|04/12/2026 05:58:29 PM|10s|TPBOG001|TERMINADO|DIARIO|BI|                                                                                      
 637|RPTE_MES_CAUSADO|04/12/2026 05:58:19 PM|04/12/2026 05:58:39 PM|20s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                                             
 373|ACT ESTADO GRIC|04/12/2026 05:58:23 PM|04/12/2026 05:58:39 PM|16s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
