@@ -1298,7 +1298,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 495|GENERACION_REPORTE_GENERAL_TUTELAS|05/12/2026 04:58:17 PM|05/12/2026 04:58:21 PM|4s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                              
 663|AUTORIZACIONES_EVT|05/12/2026 04:58:18 PM|05/12/2026 04:58:37 PM|19s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 622|RPT_GARANTIA_CALIDAD|05/12/2026 04:58:18 PM|05/12/2026 04:58:32 PM|14s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                                         
-623|RPT_GARANTIA_CALIDAD_NIT|05/12/2026 04:58:18 PM|||TPBOG001|EN EJECUCION|SEMANAL|FAMISANA|                                                                                                           
+623|RPT_GARANTIA_CALIDAD_NIT|05/12/2026 04:58:18 PM|05/12/2026 08:52:53 PM|3h 54m 35s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                              
 621|RPT_GARANTIA_GLOSAS|05/12/2026 04:58:18 PM|05/12/2026 05:13:25 PM|15m 7s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                                       
 618|REP_CIERRE_ANTICIPOS|05/12/2026 04:58:18 PM|05/12/2026 05:01:14 PM|2m 56s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 720|720_CONSULTACUENTAS|05/12/2026 05:01:08 PM|05/12/2026 05:01:12 PM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
