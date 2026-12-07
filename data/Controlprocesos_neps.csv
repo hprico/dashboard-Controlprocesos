@@ -648,7 +648,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 303|MOVILIDAD PROGRAMADA|07/12/2026 04:28:15 AM|07/12/2026 04:29:41 AM|1m 26s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 355|MOVILIDAD EPSS37|07/12/2026 04:28:15 AM|07/12/2026 04:28:31 AM|16s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                              
 547|JOB_EXT_PLANO_UDEA_RUN|07/12/2026 04:28:15 AM|07/12/2026 04:28:17 AM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
-9|AFILXEMPRESA|07/12/2026 04:28:16 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                          
+9|AFILXEMPRESA|07/12/2026 04:28:16 AM|07/12/2026 06:53:12 AM|2h 24m 56s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 220|GENERA FACTURAS PAC|07/12/2026 04:28:18 AM|07/12/2026 04:28:20 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 55|TAREA_4_CARGUESUPCV5|07/12/2026 04:28:18 AM|07/12/2026 04:28:21 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|07/12/2026 04:28:18 AM|07/12/2026 04:28:20 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
