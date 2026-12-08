@@ -631,7 +631,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 355|MOVILIDAD EPSS37|08/12/2026 04:28:14 AM|08/12/2026 04:28:41 AM|27s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                              
 547|JOB_EXT_PLANO_UDEA_RUN|08/12/2026 04:28:14 AM|08/12/2026 04:28:16 AM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 303|MOVILIDAD PROGRAMADA|08/12/2026 04:28:14 AM|08/12/2026 04:29:38 AM|1m 24s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
-9|AFILXEMPRESA|08/12/2026 04:28:15 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                          
+9|AFILXEMPRESA|08/12/2026 04:28:15 AM|08/12/2026 06:49:49 AM|2h 21m 34s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 730|ACT BANDEJA MASTER|08/12/2026 04:28:15 AM|08/12/2026 04:28:42 AM|27s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 270|CARGA MAPIISSUPC|08/12/2026 04:28:17 AM|08/12/2026 04:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
 271|DESCARGUE MAPISSSUPC|08/12/2026 04:28:17 AM|08/12/2026 04:28:20 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
