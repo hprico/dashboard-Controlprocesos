@@ -1143,11 +1143,11 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 547|JOB_EXT_PLANO_UDEA_RUN|09/12/2026 01:58:13 PM|09/12/2026 01:58:17 PM|4s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 730|ACT BANDEJA MASTER|09/12/2026 01:58:13 PM|09/12/2026 01:58:36 PM|23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 354|MOVILIDAD DNP|09/12/2026 01:58:13 PM|09/12/2026 01:58:21 PM|8s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                  
-587|PREVALIDACION|09/12/2026 01:58:15 PM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                       
+587|PREVALIDACION|09/12/2026 01:58:15 PM|09/12/2026 02:32:59 PM|34m 44s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 453|MARCACION DE TUTELAS|09/12/2026 01:58:15 PM|09/12/2026 01:58:23 PM|8s|TPBOG001|TERMINADO|DIARIO|N/A|                                                                                                
 364|NOVEDADES DE AUTORIZACION POR USUARIO|09/12/2026 01:58:15 PM|09/12/2026 01:58:34 PM|19s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                        
-592|REP_OFICINA_VIRTUAL|09/12/2026 01:58:15 PM|||TPBOG001|EN EJECUCION|DIARIO|APPNEPS|                                                                                                                  
-671|EXPORTABLES_V3|09/12/2026 01:58:15 PM|||TPBOG001|EN EJECUCION|DIARIO|APPNEPS|                                                                                                                       
+592|REP_OFICINA_VIRTUAL|09/12/2026 01:58:15 PM|09/12/2026 02:26:55 PM|28m 40s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                        
+671|EXPORTABLES_V3|09/12/2026 01:58:15 PM|09/12/2026 02:23:45 PM|25m 30s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                             
 270|CARGA MAPIISSUPC|09/12/2026 01:58:16 PM|09/12/2026 01:58:19 PM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
 602|RADICACION_PORTAL_TRANSCRIPCION|09/12/2026 01:58:16 PM|09/12/2026 01:58:30 PM|14s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                
 222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|09/12/2026 01:58:16 PM|09/12/2026 01:58:19 PM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
