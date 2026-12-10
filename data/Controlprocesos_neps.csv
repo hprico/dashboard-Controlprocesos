@@ -380,7 +380,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 220|GENERA FACTURAS PAC|10/12/2026 12:18:16 AM|10/12/2026 12:18:18 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 720|720_CONSULTACUENTAS|10/12/2026 12:21:07 AM|10/12/2026 12:21:10 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|10/12/2026 12:26:07 AM|10/12/2026 12:26:09 AM|2s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-141|AUDITA|10/12/2026 12:28:12 AM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                              
+141|AUDITA|10/12/2026 12:28:12 AM|10/12/2026 06:58:13 AM|6h 30m 1s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                  
 303|MOVILIDAD PROGRAMADA|10/12/2026 12:28:12 AM|10/12/2026 12:29:20 AM|1m 8s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                        
 355|MOVILIDAD EPSS37|10/12/2026 12:28:13 AM|10/12/2026 12:28:30 AM|17s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                              
 547|JOB_EXT_PLANO_UDEA_RUN|10/12/2026 12:28:13 AM|10/12/2026 12:28:16 AM|3s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
