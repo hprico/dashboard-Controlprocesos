@@ -1349,7 +1349,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 720|720_CONSULTACUENTAS|10/12/2026 05:51:04 PM|10/12/2026 05:51:08 PM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|10/12/2026 05:56:04 PM|10/12/2026 05:56:07 PM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 303|MOVILIDAD PROGRAMADA|10/12/2026 05:58:11 PM|10/12/2026 06:00:01 PM|1m 50s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
-142|VERIFICADOR DE NOVEDADES|10/12/2026 05:58:11 PM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                            
+142|VERIFICADOR DE NOVEDADES|10/12/2026 05:58:11 PM|10/12/2026 06:56:45 PM|58m 34s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                  
 147|ARCHIVOS PARA COLSUBSIDIO|10/12/2026 05:58:11 PM|10/12/2026 06:00:33 PM|2m 22s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                  
 134|GESTION|10/12/2026 05:58:11 PM|10/12/2026 05:59:51 PM|1m 40s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                    
 354|MOVILIDAD DNP|10/12/2026 05:58:13 PM|10/12/2026 05:58:20 PM|7s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                  
