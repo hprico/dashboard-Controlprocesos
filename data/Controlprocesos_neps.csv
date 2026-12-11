@@ -381,7 +381,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|11/12/2026 12:18:15 AM|11/12/2026 12:18:17 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 720|720_CONSULTACUENTAS|11/12/2026 12:21:05 AM|11/12/2026 12:21:08 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|11/12/2026 12:26:05 AM|11/12/2026 12:26:08 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-141|AUDITA|11/12/2026 12:28:12 AM|||BDBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                              
+141|AUDITA|11/12/2026 12:28:12 AM|11/12/2026 06:58:12 AM|6h 30m|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
 303|MOVILIDAD PROGRAMADA|11/12/2026 12:28:12 AM|11/12/2026 12:29:26 AM|1m 14s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 355|MOVILIDAD EPSS37|11/12/2026 12:28:12 AM|11/12/2026 12:28:21 AM|9s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
 547|JOB_EXT_PLANO_UDEA_RUN|11/12/2026 12:28:12 AM|11/12/2026 12:28:14 AM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
@@ -753,4 +753,3 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 18|DETALLE_AFILIADOS_MES|01/12/2026 05:58:23 AM|||FSBOG001|EN EJECUCION|MENSUAL|FAMISANA|                                                                                                               
 18|DETALLE_AFILIADOS_MES|01/12/2026 05:58:22 AM|||FSBOG001|EN EJECUCION|MENSUAL|FAMISANA|                                                                                                               
 359|HISTORICO 3951|10/12/2026 10:58:13 PM|||BDBOG001|EN EJECUCION|DIARIO|PR_BATCH|                                                                                                                      
-694|CARGUE_MEDICAMENTOS|10/12/2026 04:58:14 PM|||TPBOG001|EN EJECUCION|SEMANAL|PR_BATCH|                                                                                                                
