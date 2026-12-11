@@ -1145,9 +1145,9 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 547|JOB_EXT_PLANO_UDEA_RUN|11/12/2026 01:58:12 PM|11/12/2026 01:58:14 PM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 354|MOVILIDAD DNP|11/12/2026 01:58:12 PM|11/12/2026 01:58:18 PM|6s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                  
 453|MARCACION DE TUTELAS|11/12/2026 01:58:14 PM|11/12/2026 01:58:22 PM|8s|TPBOG001|TERMINADO|DIARIO|N/A|                                                                                                
-587|PREVALIDACION|11/12/2026 01:58:14 PM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                       
+587|PREVALIDACION|11/12/2026 01:58:14 PM|11/12/2026 02:40:06 PM|41m 52s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 602|RADICACION_PORTAL_TRANSCRIPCION|11/12/2026 01:58:14 PM|11/12/2026 01:58:24 PM|10s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                
-592|REP_OFICINA_VIRTUAL|11/12/2026 01:58:14 PM|||TPBOG001|EN EJECUCION|DIARIO|APPNEPS|                                                                                                                  
+592|REP_OFICINA_VIRTUAL|11/12/2026 01:58:14 PM|11/12/2026 02:27:10 PM|28m 56s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                        
 671|EXPORTABLES_V3|11/12/2026 01:58:14 PM|11/12/2026 02:24:21 PM|26m 7s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                              
 364|NOVEDADES DE AUTORIZACION POR USUARIO|11/12/2026 01:58:15 PM|11/12/2026 02:00:14 PM|1m 59s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                     
 318|FACTURAS PENDIENTES|11/12/2026 01:58:21 PM|11/12/2026 01:58:56 PM|35s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                           
