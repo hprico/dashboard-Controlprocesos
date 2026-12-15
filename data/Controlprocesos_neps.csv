@@ -788,7 +788,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 547|JOB_EXT_PLANO_UDEA_RUN|15/12/2026 06:28:09 AM|15/12/2026 06:28:11 AM|2s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 445|REPORTE_INFORME_DIARIO_AUT|15/12/2026 06:28:10 AM|15/12/2026 06:35:28 AM|7m 18s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                 
 345|REP FACTURAS PAC|15/12/2026 06:28:10 AM|15/12/2026 06:28:13 AM|3s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
-707|NOTIFICACION_GLOSAS|15/12/2026 06:28:10 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                 
+707|NOTIFICACION_GLOSAS|15/12/2026 06:28:10 AM|15/12/2026 07:17:09 AM|48m 59s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 249|AUTORIZACIONES DE MEDICAMENTOS - CAFAM|15/12/2026 06:29:11 AM|15/12/2026 06:37:30 AM|8m 19s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                     
 720|720_CONSULTACUENTAS|15/12/2026 06:31:01 AM|15/12/2026 06:31:04 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|15/12/2026 06:36:01 AM|15/12/2026 06:36:04 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
