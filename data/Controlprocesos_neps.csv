@@ -498,7 +498,7 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 438|MEDICAMENTOS CONTROLADOS|21/12/2026 01:58:10 AM|21/12/2026 01:59:54 AM|1m 44s|TPBOG001|TERMINADO|DIARIO|N/A|                                                                                        
 628|REP_FACT_PROCESADAS|21/12/2026 01:58:11 AM|21/12/2026 02:16:09 AM|17m 58s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                                      
 547|JOB_EXT_PLANO_UDEA_RUN|21/12/2026 01:58:11 AM|21/12/2026 01:58:17 AM|6s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
-89|REPORTE AUDITORIA IQ|21/12/2026 01:58:11 AM|||TPBOG001|EN EJECUCION|DIARIO|FAMISANA|                                                                                                                 
+89|REPORTE AUDITORIA IQ|21/12/2026 01:58:11 AM|21/12/2026 10:49:52 AM|8h 51m 41s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                    
 730|ACT BANDEJA MASTER|21/12/2026 01:58:11 AM|21/12/2026 01:58:37 AM|26s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 592|REP_OFICINA_VIRTUAL|21/12/2026 01:58:12 AM|21/12/2026 02:27:41 AM|29m 29s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                        
 484|PRIORIZADOS CALLCENTER|21/12/2026 01:58:12 AM|21/12/2026 01:58:20 AM|8s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
