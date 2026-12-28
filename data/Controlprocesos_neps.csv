@@ -381,12 +381,12 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 424|REPORTE_ENVIADA_REGISTRADA|27/12/2026 11:59:04 PM|27/12/2026 11:59:10 PM|6s|TPBOG001|TERMINADO|MENSUAL|FAMISANA|                                                                                    
 390|PRESTADORES INSC CONT|28/12/2026 12:00:03 AM|28/12/2026 12:03:56 AM|3m 53s|TPBOG001|TERMINADO|MENSUAL|FAMISANA|                                                                                     
 720|720_CONSULTACUENTAS|28/12/2026 12:00:54 AM|28/12/2026 12:00:59 AM|5s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-673|REP_ASIGNACION_OPERADOR|28/12/2026 12:03:03 AM|28/12/2026 01:19:32 AM|1h 16m 29s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                
 481|REPORTE_PTI_GESTION|28/12/2026 12:03:03 AM|28/12/2026 02:26:49 AM|2h 23m 46s|TPBOG001|TERMINADO|DIARIO|PR_BATCH|                                                                                    
+673|REP_ASIGNACION_OPERADOR|28/12/2026 12:03:03 AM|28/12/2026 01:19:32 AM|1h 16m 29s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                
 720|720_CONSULTACUENTAS|28/12/2026 12:05:53 AM|28/12/2026 12:05:57 AM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 308|IPS SMS|28/12/2026 12:08:02 AM|28/12/2026 12:17:45 AM|9m 43s|APBOG004|TERMINADO|DIARIO|FAMISANA|                                                                                                    
-223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:08:02 AM|28/12/2026 12:08:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 220|GENERA FACTURAS PAC|28/12/2026 12:08:02 AM|28/12/2026 12:08:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:08:02 AM|28/12/2026 12:08:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 388|REP IPS ESPECIALIZADA|28/12/2026 12:08:15 AM|28/12/2026 12:08:24 AM|9s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                          
 720|720_CONSULTACUENTAS|28/12/2026 12:10:53 AM|28/12/2026 12:10:56 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 730|ACT BANDEJA MASTER|28/12/2026 12:13:03 AM|28/12/2026 12:13:26 AM|23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
@@ -397,57 +397,57 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 720|720_CONSULTACUENTAS|28/12/2026 12:25:53 AM|28/12/2026 12:25:57 AM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 355|MOVILIDAD EPSS37|28/12/2026 12:28:02 AM|28/12/2026 12:28:10 AM|8s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
 141|AUDITA|28/12/2026 12:28:02 AM|28/12/2026 06:58:02 AM|6h 30m|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
-303|MOVILIDAD PROGRAMADA|28/12/2026 12:28:02 AM|28/12/2026 12:29:16 AM|1m 14s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 271|DESCARGUE MAPISSSUPC|28/12/2026 12:28:02 AM|28/12/2026 12:28:05 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
 270|CARGA MAPIISSUPC|28/12/2026 12:28:02 AM|28/12/2026 12:28:05 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
 55|TAREA_4_CARGUESUPCV5|28/12/2026 12:28:02 AM|28/12/2026 12:28:05 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:28:02 AM|28/12/2026 12:28:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+303|MOVILIDAD PROGRAMADA|28/12/2026 12:28:02 AM|28/12/2026 12:29:16 AM|1m 14s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|28/12/2026 12:28:02 AM|28/12/2026 12:28:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
 220|GENERA FACTURAS PAC|28/12/2026 12:28:02 AM|28/12/2026 12:28:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 730|ACT BANDEJA MASTER|28/12/2026 12:28:03 AM|28/12/2026 12:28:24 AM|21s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
-21|IMAGENES|28/12/2026 12:28:09 AM|28/12/2026 01:31:09 AM|1h 3m|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
 28|VARIOS_AFILIACIONES|28/12/2026 12:28:09 AM|28/12/2026 12:44:49 AM|16m 40s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                        
+21|IMAGENES|28/12/2026 12:28:09 AM|28/12/2026 01:31:09 AM|1h 3m|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                     
 547|JOB_EXT_PLANO_UDEA_RUN|28/12/2026 12:28:12 AM|28/12/2026 12:28:15 AM|3s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 720|720_CONSULTACUENTAS|28/12/2026 12:30:53 AM|28/12/2026 12:30:58 AM|5s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|28/12/2026 12:35:54 AM|28/12/2026 12:35:57 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 220|GENERA FACTURAS PAC|28/12/2026 12:38:02 AM|28/12/2026 12:38:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:38:02 AM|28/12/2026 12:38:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 720|720_CONSULTACUENTAS|28/12/2026 12:40:53 AM|28/12/2026 12:40:56 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-730|ACT BANDEJA MASTER|28/12/2026 12:43:03 AM|28/12/2026 12:43:24 AM|21s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 356|MOVILIDAD EPSS41|28/12/2026 12:43:03 AM|28/12/2026 12:43:11 AM|8s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
+730|ACT BANDEJA MASTER|28/12/2026 12:43:03 AM|28/12/2026 12:43:24 AM|21s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
 720|720_CONSULTACUENTAS|28/12/2026 12:45:54 AM|28/12/2026 12:46:00 AM|6s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:48:02 AM|28/12/2026 12:48:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
 220|GENERA FACTURAS PAC|28/12/2026 12:48:02 AM|28/12/2026 12:48:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 720|720_CONSULTACUENTAS|28/12/2026 12:50:53 AM|28/12/2026 12:50:56 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|28/12/2026 12:55:53 AM|28/12/2026 12:55:56 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
-157|CAMBIO MASIVO IPS|28/12/2026 12:58:02 AM|28/12/2026 01:00:01 AM|1m 59s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                          
 303|MOVILIDAD PROGRAMADA|28/12/2026 12:58:02 AM|28/12/2026 12:59:39 AM|1m 37s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
 111|6_LIMPIA_TEMPORALES|28/12/2026 12:58:02 AM|28/12/2026 12:58:13 AM|11s|APBOG006|TERMINADO|DIARIO|N/A|                                                                                                
-220|GENERA FACTURAS PAC|28/12/2026 12:58:02 AM|28/12/2026 12:58:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 12:58:02 AM|28/12/2026 12:58:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+220|GENERA FACTURAS PAC|28/12/2026 12:58:02 AM|28/12/2026 12:58:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 387|SUSPENCION CONTRATOS PAC|28/12/2026 12:58:02 AM|28/12/2026 12:58:09 AM|7s|APBOG004|TERMINADO|SEMANAL|APPNEPS|                                                                                       
+157|CAMBIO MASIVO IPS|28/12/2026 12:58:02 AM|28/12/2026 01:00:01 AM|1m 59s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                          
 271|DESCARGUE MAPISSSUPC|28/12/2026 12:58:03 AM|28/12/2026 12:58:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
-222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|28/12/2026 12:58:03 AM|28/12/2026 12:58:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
 55|TAREA_4_CARGUESUPCV5|28/12/2026 12:58:03 AM|28/12/2026 12:58:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 270|CARGA MAPIISSUPC|28/12/2026 12:58:03 AM|28/12/2026 12:58:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
+222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|28/12/2026 12:58:03 AM|28/12/2026 12:58:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
 225|SUSPENCION SERVICIOS POR MORA|28/12/2026 12:58:04 AM|28/12/2026 12:58:06 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                   
 547|JOB_EXT_PLANO_UDEA_RUN|28/12/2026 12:58:04 AM|28/12/2026 12:58:09 AM|5s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
 30|RECAUDO_DIA|28/12/2026 12:58:06 AM|28/12/2026 05:23:57 AM|4h 25m 51s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
 650|REP_RAD_CANCER|28/12/2026 12:58:07 AM|28/12/2026 01:07:33 AM|9m 26s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                                            
 730|ACT BANDEJA MASTER|28/12/2026 12:58:08 AM|28/12/2026 12:58:44 AM|36s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+465|PRONEPS - REPORTE DIARIO|28/12/2026 12:58:08 AM|28/12/2026 12:58:23 AM|15s|TPBOG001|TERMINADO|DIARIO|PR_BATCH|                                                                                      
+505|REPORTE_SISMUESTRAS_BDUA|28/12/2026 12:58:08 AM|28/12/2026 03:35:00 AM|2h 36m 52s|TPBOG001|TERMINADO|SEMANAL|BI|                                                                                    
 597|REP_SEG_DECRETO_441|28/12/2026 12:58:08 AM|28/12/2026 03:17:27 AM|2h 19m 19s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                    
 656|AUTOMATIZACION_FUENTES_PORTAFOLIO_NEPS|28/12/2026 12:58:08 AM|28/12/2026 12:58:35 AM|27s|TPBOG001|TERMINADO|DIARIO|BI|                                                                              
-505|REPORTE_SISMUESTRAS_BDUA|28/12/2026 12:58:08 AM|28/12/2026 03:35:00 AM|2h 36m 52s|TPBOG001|TERMINADO|SEMANAL|BI|                                                                                    
-465|PRONEPS - REPORTE DIARIO|28/12/2026 12:58:08 AM|28/12/2026 12:58:23 AM|15s|TPBOG001|TERMINADO|DIARIO|PR_BATCH|                                                                                      
-402|REP_FACT_ESTADOS_OUTS_AIC_CAFAM_SEMANAL|28/12/2026 12:58:09 AM|28/12/2026 04:25:31 AM|3h 27m 22s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                               
-719|REP_RAD_LINEA_BASE|28/12/2026 12:58:09 AM|28/12/2026 01:51:00 AM|52m 51s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                        
-525|EXT_COVID_DEF|28/12/2026 12:58:09 AM|28/12/2026 01:01:43 AM|3m 34s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                               
 305|REP AFILIADO ACT SUB|28/12/2026 12:58:09 AM|28/12/2026 01:40:05 AM|41m 56s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                      
-728|728_REP_TERCER_CTABAN|28/12/2026 12:58:10 AM|28/12/2026 01:26:01 AM|27m 51s|TPBOG001|TERMINADO|DIARIO|CONT|                                                                                         
-655|AUTOMATIZACION_FUENTES_POBLACION_ACTIVA|28/12/2026 12:58:10 AM|28/12/2026 12:58:42 AM|32s|TPBOG001|TERMINADO|DIARIO|BI|                                                                             
-573|REP_EXENTOS_COPAGO|28/12/2026 12:58:10 AM|28/12/2026 01:58:33 AM|1h 23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                         
+525|EXT_COVID_DEF|28/12/2026 12:58:09 AM|28/12/2026 01:01:43 AM|3m 34s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                               
+719|REP_RAD_LINEA_BASE|28/12/2026 12:58:09 AM|28/12/2026 01:51:00 AM|52m 51s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                        
+402|REP_FACT_ESTADOS_OUTS_AIC_CAFAM_SEMANAL|28/12/2026 12:58:09 AM|28/12/2026 04:25:31 AM|3h 27m 22s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                               
 45|AUTORI DIARIO|28/12/2026 12:58:10 AM|28/12/2026 04:40:59 AM|3h 42m 49s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                           
+573|REP_EXENTOS_COPAGO|28/12/2026 12:58:10 AM|28/12/2026 01:58:33 AM|1h 23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                         
 419|REP_IPS_TRC_CAPITADOSTR2|28/12/2026 12:58:10 AM|28/12/2026 12:58:42 AM|32s|TPBOG001|TERMINADO|SEMANAL|APPNEPS|                                                                                      
+655|AUTOMATIZACION_FUENTES_POBLACION_ACTIVA|28/12/2026 12:58:10 AM|28/12/2026 12:58:42 AM|32s|TPBOG001|TERMINADO|DIARIO|BI|                                                                             
+728|728_REP_TERCER_CTABAN|28/12/2026 12:58:10 AM|28/12/2026 01:26:01 AM|27m 51s|TPBOG001|TERMINADO|DIARIO|CONT|                                                                                         
 443|REPORTE_RUTANOORDINARIA|28/12/2026 12:58:11 AM|28/12/2026 12:58:54 AM|43s|TPBOG001|TERMINADO|DIARIO|PR_BATCH|                                                                                       
 720|720_CONSULTACUENTAS|28/12/2026 01:00:53 AM|28/12/2026 01:00:58 AM|5s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
 720|720_CONSULTACUENTAS|28/12/2026 01:05:53 AM|28/12/2026 01:05:56 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
@@ -950,6 +950,58 @@ CODIGO|PROCESO|FECHAINICIO|FECHAFIN|DURACION|SERVIDOR|ESTADO|FREC_EJECUCION|BASE
 271|DESCARGUE MAPISSSUPC|28/12/2026 08:58:24 AM|28/12/2026 08:58:27 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
 55|TAREA_4_CARGUESUPCV5|28/12/2026 08:58:24 AM|28/12/2026 08:58:27 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
 270|CARGA MAPIISSUPC|28/12/2026 08:58:24 AM|28/12/2026 08:58:27 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
+720|720_CONSULTACUENTAS|28/12/2026 09:00:56 AM|28/12/2026 09:01:03 AM|7s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+720|720_CONSULTACUENTAS|28/12/2026 09:05:55 AM|28/12/2026 09:05:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:08:03 AM|28/12/2026 09:08:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+220|GENERA FACTURAS PAC|28/12/2026 09:08:03 AM|28/12/2026 09:08:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+720|720_CONSULTACUENTAS|28/12/2026 09:10:55 AM|28/12/2026 09:10:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+730|ACT BANDEJA MASTER|28/12/2026 09:13:05 AM|28/12/2026 09:13:27 AM|22s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+720|720_CONSULTACUENTAS|28/12/2026 09:15:55 AM|28/12/2026 09:15:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:18:03 AM|28/12/2026 09:18:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+220|GENERA FACTURAS PAC|28/12/2026 09:18:03 AM|28/12/2026 09:18:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+720|720_CONSULTACUENTAS|28/12/2026 09:20:55 AM|28/12/2026 09:20:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+720|720_CONSULTACUENTAS|28/12/2026 09:25:56 AM|28/12/2026 09:26:00 AM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+303|MOVILIDAD PROGRAMADA|28/12/2026 09:28:03 AM|28/12/2026 09:30:47 AM|2m 44s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
+271|DESCARGUE MAPISSSUPC|28/12/2026 09:28:03 AM|28/12/2026 09:28:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
+270|CARGA MAPIISSUPC|28/12/2026 09:28:03 AM|28/12/2026 09:28:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:28:03 AM|28/12/2026 09:28:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|28/12/2026 09:28:03 AM|28/12/2026 09:28:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
+220|GENERA FACTURAS PAC|28/12/2026 09:28:03 AM|28/12/2026 09:28:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+547|JOB_EXT_PLANO_UDEA_RUN|28/12/2026 09:28:04 AM|28/12/2026 09:28:07 AM|3s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
+724|CARGUE NOVEDADES SAT|28/12/2026 09:28:04 AM|28/12/2026 09:28:10 AM|6s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                           
+55|TAREA_4_CARGUESUPCV5|28/12/2026 09:28:04 AM|28/12/2026 09:28:06 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+722|CARGUE PROCESO SAT|28/12/2026 09:28:04 AM|28/12/2026 09:28:08 AM|4s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
+730|ACT BANDEJA MASTER|28/12/2026 09:28:05 AM|28/12/2026 09:28:28 AM|23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+645|REPORTERADGOS|28/12/2026 09:28:05 AM|28/12/2026 09:33:41 AM|5m 36s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                              
+720|720_CONSULTACUENTAS|28/12/2026 09:30:55 AM|28/12/2026 09:30:59 AM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+720|720_CONSULTACUENTAS|28/12/2026 09:35:55 AM|28/12/2026 09:35:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+220|GENERA FACTURAS PAC|28/12/2026 09:38:03 AM|28/12/2026 09:38:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:38:03 AM|28/12/2026 09:38:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+720|720_CONSULTACUENTAS|28/12/2026 09:40:55 AM|28/12/2026 09:40:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+730|ACT BANDEJA MASTER|28/12/2026 09:43:04 AM|28/12/2026 09:43:27 AM|23s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+301|AUTORIZACIONES DE MEDICAMENTOS - ETICOS SERRANO|28/12/2026 09:43:05 AM|28/12/2026 09:43:29 AM|24s|APBOG006|TERMINADO|DIARIO|FAMISANA|                                                               
+720|720_CONSULTACUENTAS|28/12/2026 09:45:55 AM|28/12/2026 09:45:58 AM|3s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:48:02 AM|28/12/2026 09:48:04 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+220|GENERA FACTURAS PAC|28/12/2026 09:48:03 AM|28/12/2026 09:48:04 AM|1s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+720|720_CONSULTACUENTAS|28/12/2026 09:50:55 AM|28/12/2026 09:50:59 AM|4s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+720|720_CONSULTACUENTAS|28/12/2026 09:55:55 AM|28/12/2026 09:56:03 AM|8s|TPBOG002|TERMINADO|DIARIO|MDE|                                                                                                 
+303|MOVILIDAD PROGRAMADA|28/12/2026 09:58:03 AM|28/12/2026 09:59:55 AM|1m 52s|BDBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                       
+220|GENERA FACTURAS PAC|28/12/2026 09:58:03 AM|28/12/2026 09:58:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+223|ACTUALIZA ESTADOS DE FACTURAS PAGADAS O CANCELADAS|28/12/2026 09:58:03 AM|28/12/2026 09:58:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                              
+222|PASO DE FACTURAS POR INTERFAZ A APOTEOSYS|28/12/2026 09:58:03 AM|28/12/2026 09:58:05 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                       
+270|CARGA MAPIISSUPC|28/12/2026 09:58:03 AM|28/12/2026 09:58:06 AM|3s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                                
+271|DESCARGUE MAPISSSUPC|28/12/2026 09:58:05 AM|28/12/2026 09:58:07 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                            
+55|TAREA_4_CARGUESUPCV5|28/12/2026 09:58:05 AM|28/12/2026 09:58:07 AM|2s|APBOG004|TERMINADO|DIARIO|APPNEPS|                                                                                             
+724|CARGUE NOVEDADES SAT|28/12/2026 09:58:05 AM|28/12/2026 09:58:15 AM|10s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                          
+547|JOB_EXT_PLANO_UDEA_RUN|28/12/2026 09:58:06 AM|28/12/2026 09:58:10 AM|4s|TPBOG001|TERMINADO|DIARIO|MDE|                                                                                              
+722|CARGUE PROCESO SAT|28/12/2026 09:58:06 AM|28/12/2026 09:58:17 AM|11s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+354|MOVILIDAD DNP|28/12/2026 09:58:06 AM|28/12/2026 09:58:16 AM|10s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                                 
+525|EXT_COVID_DEF|28/12/2026 09:58:07 AM|28/12/2026 10:01:34 AM|3m 27s|TPBOG001|TERMINADO|DIARIO|APPNEPS|                                                                                               
+587|PREVALIDACION|28/12/2026 09:58:08 AM|28/12/2026 10:40:22 AM|42m 14s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                             
+364|NOVEDADES DE AUTORIZACION POR USUARIO|28/12/2026 09:58:09 AM|28/12/2026 09:59:28 AM|1m 19s|TPBOG001|TERMINADO|SEMANAL|FAMISANA|                                                                     
+730|ACT BANDEJA MASTER|28/12/2026 09:58:10 AM|28/12/2026 09:58:34 AM|24s|TPBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                            
+373|ACT ESTADO GRIC|28/12/2026 09:58:11 AM|28/12/2026 09:58:21 AM|10s|FSBOG001|TERMINADO|DIARIO|FAMISANA|                                                                                               
+243|AUTORIZACIONES DE MEDICAMENTOS - AUDIFARMA|28/12/2026 09:59:05 AM|28/12/2026 09:59:49 AM|44s|APBOG006|TERMINADO|DIARIO|FAMISANA|                                                                    
 18|DETALLE_AFILIADOS_MES|01/12/2026 05:58:23 AM|||FSBOG001|EN EJECUCION|MENSUAL|FAMISANA|                                                                                                               
 18|DETALLE_AFILIADOS_MES|01/12/2026 05:58:22 AM|||FSBOG001|EN EJECUCION|MENSUAL|FAMISANA|                                                                                                               
 359|HISTORICO 3951|27/12/2026 10:58:03 PM|||BDBOG001|EN EJECUCION|DIARIO|PR_BATCH|                                                                                                                      
